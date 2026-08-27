@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Giới thiệu</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:replace="~{fragments/menu :: navigation}"></div>
+    <h1>Trang Giới Thiệu</h1>
+    <p>Học phần: <span th:text="${course}"></span></p>
+    <p>Nội dung: <span th:text="${chapter}"></span></p>
+</body>
+</html>
